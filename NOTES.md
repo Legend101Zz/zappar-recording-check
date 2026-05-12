@@ -2,3 +2,8 @@
 
 ### 2026-05-11
 - Fix the environment variable so the two paths can no longer disagree.
+
+### 2026-05-12
+- Split the read path so the ordering holds across runs.
+- Extend the date formatting so the retry stops at the first success.
+- Extract the dependency version so the error survives the round trip instead of being flattened.
