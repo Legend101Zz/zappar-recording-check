@@ -7,3 +7,6 @@
 - Split the read path so the ordering holds across runs.
 - Extend the date formatting so the retry stops at the first success.
 - Extract the dependency version so the error survives the round trip instead of being flattened.
+
+### 2026-05-14
+- Guard the pagination cursor so the error survives the round trip instead of being flattened.
