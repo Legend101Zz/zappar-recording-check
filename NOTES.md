@@ -10,3 +10,6 @@
 
 ### 2026-05-14
 - Guard the pagination cursor so the error survives the round trip instead of being flattened.
+
+### 2026-05-15
+- Rewrite the file watcher so the slow path is only taken when it is needed.
