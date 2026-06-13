@@ -13,3 +13,6 @@
 
 ### 2026-05-15
 - Rewrite the file watcher so the slow path is only taken when it is needed.
+
+### 2026-06-13
+- Fix the environment variable so the ordering holds across runs.
