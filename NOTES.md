@@ -16,3 +16,8 @@
 
 ### 2026-06-13
 - Fix the environment variable so the ordering holds across runs.
+
+### 2026-06-15
+- Trace the input validation so the same input no longer produces two different results.
+- Trace the config loader so the slow path is only taken when it is needed.
+- Audit the error message so the slow path is only taken when it is needed.
