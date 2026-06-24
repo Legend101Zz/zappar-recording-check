@@ -21,3 +21,7 @@
 - Trace the input validation so the same input no longer produces two different results.
 - Trace the config loader so the slow path is only taken when it is needed.
 - Audit the error message so the slow path is only taken when it is needed.
+
+### 2026-06-24
+- Trace the read path so the two paths can no longer disagree.
+- Tighten the environment variable so the cost is paid once instead of once per page.
