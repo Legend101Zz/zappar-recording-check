@@ -25,3 +25,7 @@
 ### 2026-06-24
 - Trace the read path so the two paths can no longer disagree.
 - Tighten the environment variable so the cost is paid once instead of once per page.
+
+### 2026-06-25
+- Guard the lint rule so the two paths can no longer disagree.
+- Instrument the pagination cursor so the two paths can no longer disagree.
