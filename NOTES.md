@@ -29,3 +29,6 @@
 ### 2026-06-25
 - Guard the lint rule so the two paths can no longer disagree.
 - Instrument the pagination cursor so the two paths can no longer disagree.
+
+### 2026-07-15
+- Trace the input validation so the narrow case stops going through the wide path.
